@@ -1,0 +1,2 @@
+Goblin Sword is by Gelato Games. The icons and stage maps are drawn from the game's own data.
+Pack scripts: MIT license.

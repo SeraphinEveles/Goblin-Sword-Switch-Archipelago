@@ -1,0 +1,1073 @@
+{
+ "tracker_default": {
+  "type": "container",
+  "background": "#0e101a",
+  "content": {
+   "type": "dock",
+   "dropshadow": false,
+   "content": [
+    {
+     "type": "array",
+     "orientation": "horizontal",
+     "content": [
+      {
+       "type": "group",
+       "header": "Progress",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "36,36",
+        "item_margin": "2,2",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "worlds",
+          "potion",
+          "goal"
+         ],
+         [
+          "bonus1",
+          "bonus2",
+          "bonus3",
+          "bonus4",
+          "bonus5"
+         ],
+         [
+          "opt_each",
+          "opt_shop",
+          "follow"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Weapons (rows: attack 1, 2, 3)",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "36,36",
+        "item_margin": "2,2",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "dagger",
+          "katana",
+          "gladius",
+          "ice_sword",
+          "shadow_blade",
+          "broadsword",
+          "iron_claws",
+          "holy_sword",
+          "masamune",
+          "rusty_sword"
+         ],
+         [
+          "fire_sword",
+          "rune_blade",
+          "wave_sword",
+          "cutlass",
+          "soul_eater",
+          "flamberge",
+          "flame_wand"
+         ],
+         [
+          "excalibur",
+          "dragonslayer",
+          "midas_sword",
+          "thunder_spear",
+          "morning_star",
+          "demon_blade",
+          "chain_whip",
+          "great_axe",
+          "stardust_blade",
+          "trident",
+          "venom_blade",
+          "katar"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Relics (first two: World 6)",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "36,36",
+        "item_margin": "2,2",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "morph_talisman",
+          "power_bracer",
+          "red_ring",
+          "heart_ring",
+          "blue_ring",
+          "enchanted_mirror",
+          "shadow_cloak",
+          "cursed_ring",
+          "mythril_helmet",
+          "ghost_pendant"
+         ],
+         [
+          "dragon_pendant",
+          "skull_pendant",
+          "steel_gauntlet",
+          "strength_ring",
+          "divine_bracelet",
+          "wizards_staff",
+          "magic_shuriken",
+          "gem_idol",
+          "red_feather",
+          "pyro_vest"
+         ],
+         [
+          "winged_boots",
+          "fairy_pendant",
+          "phoenix_pendant",
+          "basilisk_badge",
+          "lightning_boots",
+          "book_of_the_dead",
+          "spirit_bangle",
+          "platinum_shield",
+          "demons_wallet"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Armor",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "36,36",
+        "item_margin": "2,2",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "viking_armor",
+          "ninja_suit",
+          "lion_skin",
+          "dark_armor",
+          "titan_mail"
+         ],
+         [
+          "royal_mail",
+          "noble_armor",
+          "dragon_mail",
+          "paladin_armor",
+          "mage_robe"
+         ],
+         [
+          "veterans_armor",
+          "guardians_robes",
+          "thiefs_cloak"
+         ]
+        ]
+       }
+      },
+      {
+       "type": "group",
+       "header": "Souvenirs",
+       "content": {
+        "type": "itemgrid",
+        "item_size": "36,36",
+        "item_margin": "2,2",
+        "h_alignment": "center",
+        "rows": [
+         [
+          "oil_lamp",
+          "wooden_clock",
+          "dinner_plates",
+          "chandelier"
+         ],
+         [
+          "vase",
+          "jewelry_box",
+          "old_map",
+          "armchair"
+         ],
+         [
+          "gramophone",
+          "gilded_mirror"
+         ]
+        ]
+       }
+      }
+     ],
+     "dock": "bottom"
+    },
+    {
+     "type": "tabbed",
+     "tabs": [
+      {
+       "title": "Overview",
+       "content": {
+        "type": "map",
+        "maps": [
+         "overview"
+        ]
+       }
+      },
+      {
+       "title": "World 1",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "1-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-1"
+           ]
+          }
+         },
+         {
+          "title": "1-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-2"
+           ]
+          }
+         },
+         {
+          "title": "1-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-3"
+           ]
+          }
+         },
+         {
+          "title": "1-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-4"
+           ]
+          }
+         },
+         {
+          "title": "1-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-5"
+           ]
+          }
+         },
+         {
+          "title": "1-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-6"
+           ]
+          }
+         },
+         {
+          "title": "1-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-7"
+           ]
+          }
+         },
+         {
+          "title": "1-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-8"
+           ]
+          }
+         },
+         {
+          "title": "1-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-9"
+           ]
+          }
+         },
+         {
+          "title": "1-10",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-10"
+           ]
+          }
+         },
+         {
+          "title": "1-11",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-11"
+           ]
+          }
+         },
+         {
+          "title": "1-12",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-12"
+           ]
+          }
+         },
+         {
+          "title": "1-13",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-13"
+           ]
+          }
+         },
+         {
+          "title": "1-14",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-14"
+           ]
+          }
+         },
+         {
+          "title": "1-15",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-15"
+           ]
+          }
+         },
+         {
+          "title": "1-16",
+          "content": {
+           "type": "map",
+           "maps": [
+            "1-16"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "World 2",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "2-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-1"
+           ]
+          }
+         },
+         {
+          "title": "2-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-2"
+           ]
+          }
+         },
+         {
+          "title": "2-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-3"
+           ]
+          }
+         },
+         {
+          "title": "2-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-4"
+           ]
+          }
+         },
+         {
+          "title": "2-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-5"
+           ]
+          }
+         },
+         {
+          "title": "2-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-6"
+           ]
+          }
+         },
+         {
+          "title": "2-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-7"
+           ]
+          }
+         },
+         {
+          "title": "2-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-8"
+           ]
+          }
+         },
+         {
+          "title": "2-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-9"
+           ]
+          }
+         },
+         {
+          "title": "2-10",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-10"
+           ]
+          }
+         },
+         {
+          "title": "2-11",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-11"
+           ]
+          }
+         },
+         {
+          "title": "2-12",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-12"
+           ]
+          }
+         },
+         {
+          "title": "2-13",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-13"
+           ]
+          }
+         },
+         {
+          "title": "2-14",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-14"
+           ]
+          }
+         },
+         {
+          "title": "2-15",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-15"
+           ]
+          }
+         },
+         {
+          "title": "2-16",
+          "content": {
+           "type": "map",
+           "maps": [
+            "2-16"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "World 3",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "3-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-1"
+           ]
+          }
+         },
+         {
+          "title": "3-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-2"
+           ]
+          }
+         },
+         {
+          "title": "3-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-3"
+           ]
+          }
+         },
+         {
+          "title": "3-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-4"
+           ]
+          }
+         },
+         {
+          "title": "3-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-5"
+           ]
+          }
+         },
+         {
+          "title": "3-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-6"
+           ]
+          }
+         },
+         {
+          "title": "3-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-7"
+           ]
+          }
+         },
+         {
+          "title": "3-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-8"
+           ]
+          }
+         },
+         {
+          "title": "3-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-9"
+           ]
+          }
+         },
+         {
+          "title": "3-10",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-10"
+           ]
+          }
+         },
+         {
+          "title": "3-11",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-11"
+           ]
+          }
+         },
+         {
+          "title": "3-12",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-12"
+           ]
+          }
+         },
+         {
+          "title": "3-13",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-13"
+           ]
+          }
+         },
+         {
+          "title": "3-14",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-14"
+           ]
+          }
+         },
+         {
+          "title": "3-15",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-15"
+           ]
+          }
+         },
+         {
+          "title": "3-16",
+          "content": {
+           "type": "map",
+           "maps": [
+            "3-16"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "World 4",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "4-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-1"
+           ]
+          }
+         },
+         {
+          "title": "4-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-2"
+           ]
+          }
+         },
+         {
+          "title": "4-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-3"
+           ]
+          }
+         },
+         {
+          "title": "4-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-4"
+           ]
+          }
+         },
+         {
+          "title": "4-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-5"
+           ]
+          }
+         },
+         {
+          "title": "4-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-6"
+           ]
+          }
+         },
+         {
+          "title": "4-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-7"
+           ]
+          }
+         },
+         {
+          "title": "4-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-8"
+           ]
+          }
+         },
+         {
+          "title": "4-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-9"
+           ]
+          }
+         },
+         {
+          "title": "4-10",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-10"
+           ]
+          }
+         },
+         {
+          "title": "4-11",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-11"
+           ]
+          }
+         },
+         {
+          "title": "4-12",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-12"
+           ]
+          }
+         },
+         {
+          "title": "4-13",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-13"
+           ]
+          }
+         },
+         {
+          "title": "4-14",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-14"
+           ]
+          }
+         },
+         {
+          "title": "4-15",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-15"
+           ]
+          }
+         },
+         {
+          "title": "4-16",
+          "content": {
+           "type": "map",
+           "maps": [
+            "4-16"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "World 5",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "5-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-1"
+           ]
+          }
+         },
+         {
+          "title": "5-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-2"
+           ]
+          }
+         },
+         {
+          "title": "5-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-3"
+           ]
+          }
+         },
+         {
+          "title": "5-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-4"
+           ]
+          }
+         },
+         {
+          "title": "5-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-5"
+           ]
+          }
+         },
+         {
+          "title": "5-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-6"
+           ]
+          }
+         },
+         {
+          "title": "5-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-7"
+           ]
+          }
+         },
+         {
+          "title": "5-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-8"
+           ]
+          }
+         },
+         {
+          "title": "5-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-9"
+           ]
+          }
+         },
+         {
+          "title": "5-10",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-10"
+           ]
+          }
+         },
+         {
+          "title": "5-11",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-11"
+           ]
+          }
+         },
+         {
+          "title": "5-12",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-12"
+           ]
+          }
+         },
+         {
+          "title": "5-13",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-13"
+           ]
+          }
+         },
+         {
+          "title": "5-14",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-14"
+           ]
+          }
+         },
+         {
+          "title": "5-15",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-15"
+           ]
+          }
+         },
+         {
+          "title": "5-16",
+          "content": {
+           "type": "map",
+           "maps": [
+            "5-16"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "World 6",
+       "content": {
+        "type": "tabbed",
+        "tabs": [
+         {
+          "title": "6-1",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-1"
+           ]
+          }
+         },
+         {
+          "title": "6-2",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-2"
+           ]
+          }
+         },
+         {
+          "title": "6-3",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-3"
+           ]
+          }
+         },
+         {
+          "title": "6-4",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-4"
+           ]
+          }
+         },
+         {
+          "title": "6-5",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-5"
+           ]
+          }
+         },
+         {
+          "title": "6-6",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-6"
+           ]
+          }
+         },
+         {
+          "title": "6-7",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-7"
+           ]
+          }
+         },
+         {
+          "title": "6-8",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-8"
+           ]
+          }
+         },
+         {
+          "title": "6-9",
+          "content": {
+           "type": "map",
+           "maps": [
+            "6-9"
+           ]
+          }
+         }
+        ]
+       }
+      },
+      {
+       "title": "Shop",
+       "content": {
+        "type": "map",
+        "maps": [
+         "shop"
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

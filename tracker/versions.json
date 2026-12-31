@@ -1,0 +1,12 @@
+{
+  "versions": [
+    {
+      "package_version": "1.0.0",
+      "download_url": "https://github.com/SeraphinEveles/Goblin-Sword-Switch-Archipelago/releases/download/pt1.0.0/goblin-sword-poptracker.zip",
+      "sha256": "7b1c357216d37c065111ba72cba772c1e6c9bc880bde1d84364288cfefe8a2f0",
+      "changelog": [
+        "First release: maps of all 89 stages, tracked automatically."
+      ]
+    }
+  ]
+}

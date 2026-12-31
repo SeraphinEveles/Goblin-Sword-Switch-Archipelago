@@ -1,0 +1,620 @@
+[
+ {
+  "name": "Dagger",
+  "type": "toggle",
+  "img": "images/items/dagger.png",
+  "codes": "dagger"
+ },
+ {
+  "name": "Katana",
+  "type": "toggle",
+  "img": "images/items/katana.png",
+  "codes": "katana"
+ },
+ {
+  "name": "Gladius",
+  "type": "toggle",
+  "img": "images/items/gladius.png",
+  "codes": "gladius"
+ },
+ {
+  "name": "Ice Sword",
+  "type": "toggle",
+  "img": "images/items/ice_sword.png",
+  "codes": "ice_sword"
+ },
+ {
+  "name": "Fire Sword",
+  "type": "toggle",
+  "img": "images/items/fire_sword.png",
+  "codes": "fire_sword"
+ },
+ {
+  "name": "Shadow Blade",
+  "type": "toggle",
+  "img": "images/items/shadow_blade.png",
+  "codes": "shadow_blade"
+ },
+ {
+  "name": "Rune Blade",
+  "type": "toggle",
+  "img": "images/items/rune_blade.png",
+  "codes": "rune_blade"
+ },
+ {
+  "name": "Wave Sword",
+  "type": "toggle",
+  "img": "images/items/wave_sword.png",
+  "codes": "wave_sword"
+ },
+ {
+  "name": "Cutlass",
+  "type": "toggle",
+  "img": "images/items/cutlass.png",
+  "codes": "cutlass"
+ },
+ {
+  "name": "Excalibur",
+  "type": "toggle",
+  "img": "images/items/excalibur.png",
+  "codes": "excalibur"
+ },
+ {
+  "name": "Dragonslayer",
+  "type": "toggle",
+  "img": "images/items/dragonslayer.png",
+  "codes": "dragonslayer"
+ },
+ {
+  "name": "Soul Eater",
+  "type": "toggle",
+  "img": "images/items/soul_eater.png",
+  "codes": "soul_eater"
+ },
+ {
+  "name": "Midas Sword",
+  "type": "toggle",
+  "img": "images/items/midas_sword.png",
+  "codes": "midas_sword"
+ },
+ {
+  "name": "Broadsword",
+  "type": "toggle",
+  "img": "images/items/broadsword.png",
+  "codes": "broadsword"
+ },
+ {
+  "name": "Iron Claws",
+  "type": "toggle",
+  "img": "images/items/iron_claws.png",
+  "codes": "iron_claws"
+ },
+ {
+  "name": "Holy Sword",
+  "type": "toggle",
+  "img": "images/items/holy_sword.png",
+  "codes": "holy_sword"
+ },
+ {
+  "name": "Masamune",
+  "type": "toggle",
+  "img": "images/items/masamune.png",
+  "codes": "masamune"
+ },
+ {
+  "name": "Flamberge",
+  "type": "toggle",
+  "img": "images/items/flamberge.png",
+  "codes": "flamberge"
+ },
+ {
+  "name": "Thunder Spear",
+  "type": "toggle",
+  "img": "images/items/thunder_spear.png",
+  "codes": "thunder_spear"
+ },
+ {
+  "name": "Morning Star",
+  "type": "toggle",
+  "img": "images/items/morning_star.png",
+  "codes": "morning_star"
+ },
+ {
+  "name": "Demon Blade",
+  "type": "toggle",
+  "img": "images/items/demon_blade.png",
+  "codes": "demon_blade"
+ },
+ {
+  "name": "Chain Whip",
+  "type": "toggle",
+  "img": "images/items/chain_whip.png",
+  "codes": "chain_whip"
+ },
+ {
+  "name": "Great Axe",
+  "type": "toggle",
+  "img": "images/items/great_axe.png",
+  "codes": "great_axe"
+ },
+ {
+  "name": "Flame Wand",
+  "type": "toggle",
+  "img": "images/items/flame_wand.png",
+  "codes": "flame_wand"
+ },
+ {
+  "name": "Stardust Blade",
+  "type": "toggle",
+  "img": "images/items/stardust_blade.png",
+  "codes": "stardust_blade"
+ },
+ {
+  "name": "Trident",
+  "type": "toggle",
+  "img": "images/items/trident.png",
+  "codes": "trident"
+ },
+ {
+  "name": "Rusty Sword",
+  "type": "toggle",
+  "img": "images/items/rusty_sword.png",
+  "codes": "rusty_sword"
+ },
+ {
+  "name": "Venom Blade",
+  "type": "toggle",
+  "img": "images/items/venom_blade.png",
+  "codes": "venom_blade"
+ },
+ {
+  "name": "Katar",
+  "type": "toggle",
+  "img": "images/items/katar.png",
+  "codes": "katar"
+ },
+ {
+  "name": "Viking Armor",
+  "type": "toggle",
+  "img": "images/items/viking_armor.png",
+  "codes": "viking_armor"
+ },
+ {
+  "name": "Ninja Suit",
+  "type": "toggle",
+  "img": "images/items/ninja_suit.png",
+  "codes": "ninja_suit"
+ },
+ {
+  "name": "Lion Skin",
+  "type": "toggle",
+  "img": "images/items/lion_skin.png",
+  "codes": "lion_skin"
+ },
+ {
+  "name": "Dark Armor",
+  "type": "toggle",
+  "img": "images/items/dark_armor.png",
+  "codes": "dark_armor"
+ },
+ {
+  "name": "Titan Mail",
+  "type": "toggle",
+  "img": "images/items/titan_mail.png",
+  "codes": "titan_mail"
+ },
+ {
+  "name": "Royal Mail",
+  "type": "toggle",
+  "img": "images/items/royal_mail.png",
+  "codes": "royal_mail"
+ },
+ {
+  "name": "Noble Armor",
+  "type": "toggle",
+  "img": "images/items/noble_armor.png",
+  "codes": "noble_armor"
+ },
+ {
+  "name": "Dragon Mail",
+  "type": "toggle",
+  "img": "images/items/dragon_mail.png",
+  "codes": "dragon_mail"
+ },
+ {
+  "name": "Paladin Armor",
+  "type": "toggle",
+  "img": "images/items/paladin_armor.png",
+  "codes": "paladin_armor"
+ },
+ {
+  "name": "Mage Robe",
+  "type": "toggle",
+  "img": "images/items/mage_robe.png",
+  "codes": "mage_robe"
+ },
+ {
+  "name": "Veteran's Armor",
+  "type": "toggle",
+  "img": "images/items/veterans_armor.png",
+  "codes": "veterans_armor"
+ },
+ {
+  "name": "Guardian's Robes",
+  "type": "toggle",
+  "img": "images/items/guardians_robes.png",
+  "codes": "guardians_robes"
+ },
+ {
+  "name": "Thief's Cloak",
+  "type": "toggle",
+  "img": "images/items/thiefs_cloak.png",
+  "codes": "thiefs_cloak"
+ },
+ {
+  "name": "Red Ring",
+  "type": "toggle",
+  "img": "images/items/red_ring.png",
+  "codes": "red_ring"
+ },
+ {
+  "name": "Heart Ring",
+  "type": "toggle",
+  "img": "images/items/heart_ring.png",
+  "codes": "heart_ring"
+ },
+ {
+  "name": "Blue Ring",
+  "type": "toggle",
+  "img": "images/items/blue_ring.png",
+  "codes": "blue_ring"
+ },
+ {
+  "name": "Enchanted Mirror",
+  "type": "toggle",
+  "img": "images/items/enchanted_mirror.png",
+  "codes": "enchanted_mirror"
+ },
+ {
+  "name": "Shadow Cloak",
+  "type": "toggle",
+  "img": "images/items/shadow_cloak.png",
+  "codes": "shadow_cloak"
+ },
+ {
+  "name": "Cursed Ring",
+  "type": "toggle",
+  "img": "images/items/cursed_ring.png",
+  "codes": "cursed_ring"
+ },
+ {
+  "name": "Mythril Helmet",
+  "type": "toggle",
+  "img": "images/items/mythril_helmet.png",
+  "codes": "mythril_helmet"
+ },
+ {
+  "name": "Ghost Pendant",
+  "type": "toggle",
+  "img": "images/items/ghost_pendant.png",
+  "codes": "ghost_pendant"
+ },
+ {
+  "name": "Dragon Pendant",
+  "type": "toggle",
+  "img": "images/items/dragon_pendant.png",
+  "codes": "dragon_pendant"
+ },
+ {
+  "name": "Skull Pendant",
+  "type": "toggle",
+  "img": "images/items/skull_pendant.png",
+  "codes": "skull_pendant"
+ },
+ {
+  "name": "Steel Gauntlet",
+  "type": "toggle",
+  "img": "images/items/steel_gauntlet.png",
+  "codes": "steel_gauntlet"
+ },
+ {
+  "name": "Strength Ring",
+  "type": "toggle",
+  "img": "images/items/strength_ring.png",
+  "codes": "strength_ring"
+ },
+ {
+  "name": "Divine Bracelet",
+  "type": "toggle",
+  "img": "images/items/divine_bracelet.png",
+  "codes": "divine_bracelet"
+ },
+ {
+  "name": "Wizard's Staff",
+  "type": "toggle",
+  "img": "images/items/wizards_staff.png",
+  "codes": "wizards_staff"
+ },
+ {
+  "name": "Magic Shuriken",
+  "type": "toggle",
+  "img": "images/items/magic_shuriken.png",
+  "codes": "magic_shuriken"
+ },
+ {
+  "name": "Gem Idol",
+  "type": "toggle",
+  "img": "images/items/gem_idol.png",
+  "codes": "gem_idol"
+ },
+ {
+  "name": "Red Feather",
+  "type": "toggle",
+  "img": "images/items/red_feather.png",
+  "codes": "red_feather"
+ },
+ {
+  "name": "Pyro Vest",
+  "type": "toggle",
+  "img": "images/items/pyro_vest.png",
+  "codes": "pyro_vest"
+ },
+ {
+  "name": "Winged Boots",
+  "type": "toggle",
+  "img": "images/items/winged_boots.png",
+  "codes": "winged_boots"
+ },
+ {
+  "name": "Fairy Pendant",
+  "type": "toggle",
+  "img": "images/items/fairy_pendant.png",
+  "codes": "fairy_pendant"
+ },
+ {
+  "name": "Phoenix Pendant",
+  "type": "toggle",
+  "img": "images/items/phoenix_pendant.png",
+  "codes": "phoenix_pendant"
+ },
+ {
+  "name": "Basilisk Badge",
+  "type": "toggle",
+  "img": "images/items/basilisk_badge.png",
+  "codes": "basilisk_badge"
+ },
+ {
+  "name": "Lightning Boots",
+  "type": "toggle",
+  "img": "images/items/lightning_boots.png",
+  "codes": "lightning_boots"
+ },
+ {
+  "name": "Book of the Dead",
+  "type": "toggle",
+  "img": "images/items/book_of_the_dead.png",
+  "codes": "book_of_the_dead"
+ },
+ {
+  "name": "Spirit Bangle",
+  "type": "toggle",
+  "img": "images/items/spirit_bangle.png",
+  "codes": "spirit_bangle"
+ },
+ {
+  "name": "Platinum Shield",
+  "type": "toggle",
+  "img": "images/items/platinum_shield.png",
+  "codes": "platinum_shield"
+ },
+ {
+  "name": "Demon's Wallet",
+  "type": "toggle",
+  "img": "images/items/demons_wallet.png",
+  "codes": "demons_wallet"
+ },
+ {
+  "name": "Power Bracer",
+  "type": "toggle",
+  "img": "images/items/power_bracer.png",
+  "codes": "power_bracer"
+ },
+ {
+  "name": "Morph Talisman",
+  "type": "toggle",
+  "img": "images/items/morph_talisman.png",
+  "codes": "morph_talisman"
+ },
+ {
+  "name": "Oil Lamp",
+  "type": "toggle",
+  "img": "images/items/oil_lamp.png",
+  "codes": "oil_lamp"
+ },
+ {
+  "name": "Wooden Clock",
+  "type": "toggle",
+  "img": "images/items/wooden_clock.png",
+  "codes": "wooden_clock"
+ },
+ {
+  "name": "Dinner Plates",
+  "type": "toggle",
+  "img": "images/items/dinner_plates.png",
+  "codes": "dinner_plates"
+ },
+ {
+  "name": "Chandelier",
+  "type": "toggle",
+  "img": "images/items/chandelier.png",
+  "codes": "chandelier"
+ },
+ {
+  "name": "Vase",
+  "type": "toggle",
+  "img": "images/items/vase.png",
+  "codes": "vase"
+ },
+ {
+  "name": "Jewelry Box",
+  "type": "toggle",
+  "img": "images/items/jewelry_box.png",
+  "codes": "jewelry_box"
+ },
+ {
+  "name": "Old Map",
+  "type": "toggle",
+  "img": "images/items/old_map.png",
+  "codes": "old_map"
+ },
+ {
+  "name": "Armchair",
+  "type": "toggle",
+  "img": "images/items/armchair.png",
+  "codes": "armchair"
+ },
+ {
+  "name": "Gramophone",
+  "type": "toggle",
+  "img": "images/items/gramophone.png",
+  "codes": "gramophone"
+ },
+ {
+  "name": "Gilded Mirror",
+  "type": "toggle",
+  "img": "images/items/gilded_mirror.png",
+  "codes": "gilded_mirror"
+ },
+ {
+  "name": "Worlds open (Progressive World)",
+  "type": "progressive",
+  "allow_disabled": false,
+  "loop": false,
+  "stages": [
+   {
+    "img": "images/items/worlds0.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/worlds1.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/worlds2.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/worlds3.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/worlds4.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/worlds5.png",
+    "codes": "worlds",
+    "inherit_codes": false
+   }
+  ]
+ },
+ {
+  "name": "Goal: the last world, or all bosses",
+  "type": "progressive",
+  "allow_disabled": false,
+  "loop": false,
+  "stages": [
+   {
+    "img": "images/items/goal0.png",
+    "codes": "goal",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/goal1.png",
+    "codes": "goal",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/goal2.png",
+    "codes": "goal",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/goal3.png",
+    "codes": "goal",
+    "inherit_codes": false
+   },
+   {
+    "img": "images/items/goal4.png",
+    "codes": "goal",
+    "inherit_codes": false
+   }
+  ],
+  "initial_stage_idx": 4
+ },
+ {
+  "name": "Life Potion (every 4 make an energy bar)",
+  "type": "consumable",
+  "img": "images/items/potion.png",
+  "codes": "potion",
+  "max_quantity": 12,
+  "overlay_background": "#c0101420",
+  "overlay_font_size": 12
+ },
+ {
+  "name": "World 1 Bonus Stage",
+  "type": "toggle",
+  "img": "images/items/bonus1.png",
+  "codes": "bonus1"
+ },
+ {
+  "name": "World 2 Bonus Stage",
+  "type": "toggle",
+  "img": "images/items/bonus2.png",
+  "codes": "bonus2"
+ },
+ {
+  "name": "World 3 Bonus Stage",
+  "type": "toggle",
+  "img": "images/items/bonus3.png",
+  "codes": "bonus3"
+ },
+ {
+  "name": "World 4 Bonus Stage",
+  "type": "toggle",
+  "img": "images/items/bonus4.png",
+  "codes": "bonus4"
+ },
+ {
+  "name": "World 5 Bonus Stage",
+  "type": "toggle",
+  "img": "images/items/bonus5.png",
+  "codes": "bonus5"
+ },
+ {
+  "name": "Option: each crystal is a check",
+  "type": "toggle",
+  "img": "images/items/opt_each.png",
+  "codes": "opt_each",
+  "initial_active_state": true
+ },
+ {
+  "name": "Option: shop checks",
+  "type": "toggle",
+  "img": "images/items/opt_shop.png",
+  "codes": "opt_shop",
+  "initial_active_state": true
+ },
+ {
+  "name": "Follow the game: switch maps by itself",
+  "type": "toggle",
+  "img": "images/items/follow.png",
+  "codes": "follow",
+  "initial_active_state": true
+ }
+]
